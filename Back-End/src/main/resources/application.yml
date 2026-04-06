@@ -1,0 +1,11 @@
+spring:
+  thymeleaf:
+    encoding: UTF-8
+  application:
+    name: SanSam
+  profiles:
+    default: local  # 기본은 local로
+    group:
+      perf: [perf, prod]
+      local: local
+      test: test
